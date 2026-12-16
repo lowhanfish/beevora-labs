@@ -117,10 +117,15 @@ export default function Products() {
                     </div>
 
                     <div className="pt-4 flex flex-wrap gap-4 items-center">
-                      <button className="px-6 py-3 rounded-full btn-cyber-primary text-xs sm:text-sm font-semibold flex items-center gap-2">
+                      <a
+                        href="https://toto.beevoralabs.com"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="px-6 py-3 rounded-full btn-cyber-primary text-xs sm:text-sm font-semibold flex items-center gap-2"
+                      >
                         <span>Deploy TotO-L</span>
                         <ArrowRight className="w-4 h-4" />
-                      </button>
+                      </a>
                       <span className="text-xs font-mono text-foreground/60 flex items-center gap-1.5">
                         <Zap className="w-3.5 h-3.5 text-amber-700 dark:text-yellow-400" /> 14-day zero commitment trial
                       </span>

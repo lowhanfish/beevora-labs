@@ -15,7 +15,7 @@ import {
 
 const footerLinks = {
   Platform: [
-    { name: "TotO-L Omni-Channel", href: "#products" },
+    { name: "TotO-L Omni-Channel", href: "https://toto.beevoralabs.com" },
     { name: "Orbit-Trace CRM", href: "#products" },
     { name: "Global Edge Network", href: "#features" },
     { name: "REST & GraphQL APIs", href: "#features" },
