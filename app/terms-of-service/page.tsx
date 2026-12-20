@@ -17,7 +17,36 @@ export default function TermsOfService() {
                             Beevora Labs Terms of Service
                         </p>
                         <p className="text-sm text-foreground/60 mt-2">
-                            Effective: May 2026
+                            Effective: December 2026
+                        </p>
+                    </div>
+
+                    <div className="bg-card-bg border border-card-border rounded-2xl p-6 mb-8 text-sm text-foreground/80 space-y-2">
+                        <p>
+                            BeeVora Labs and its products{" "}
+                            <a href="https://toto.beevoralabs.com" target="_blank" rel="noopener noreferrer" className="text-[#f59e0b] underline underline-offset-2">
+                                TotO
+                            </a>{" "}
+                            and{" "}
+                            <a href="https://mbuti.beevoralabs.com" target="_blank" rel="noopener noreferrer" className="text-[#f59e0b] underline underline-offset-2">
+                                MBUTI
+                            </a>{" "}
+                            are operated by <strong className="text-foreground">CV. Tensei Flow</strong>.
+                        </p>
+                        <p>
+                            <strong className="text-foreground">Address:</strong> BTN Graha Poasia Mas Blok A, Kel. Anduonohu, Kec. Poasia, Kota Kendari, Sulawesi Tenggara 93231
+                        </p>
+                        <p>
+                            <strong className="text-foreground">Phone:</strong>{" "}
+                            <a href="tel:+6282114737897" className="text-[#f59e0b] hover:underline">+62 821-1473-7897</a>
+                            {" | "}
+                            <a href="tel:+6282291662895" className="text-foreground/70 hover:underline">+62 822-9166-2895 (Support)</a>
+                        </p>
+                        <p>
+                            <strong className="text-foreground">Email:</strong>{" "}
+                            <a href="mailto:admin@beevoralabs.com" className="text-[#f59e0b] hover:underline">admin@beevoralabs.com</a>
+                            {" | "}
+                            <a href="mailto:lowhanfish@gmail.com" className="text-foreground/70 hover:underline">lowhanfish@gmail.com (Support)</a>
                         </p>
                     </div>
 
@@ -27,7 +56,9 @@ export default function TermsOfService() {
                                 1. Acceptance of Terms
                             </h2>
                             <p className="text-foreground/80">
-                                By accessing or using Beevora Labs services ("Services"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, do not use our Services.
+                                By accessing or using BeeVora Labs services, operated by <strong>CV. Tensei Flow</strong> (including{" "}
+                                <a href="https://toto.beevoralabs.com" target="_blank" rel="noopener noreferrer" className="text-[#f59e0b] hover:underline">TotO</a> and{" "}
+                                <a href="https://mbuti.beevoralabs.com" target="_blank" rel="noopener noreferrer" className="text-[#f59e0b] hover:underline">MBUTI</a>, collectively &quot;Services&quot;), you agree to be bound by these Terms of Service (&quot;Terms&quot;). If you do not agree to these Terms, do not use our Services.
                             </p>
                         </section>
 
@@ -163,7 +194,7 @@ export default function TermsOfService() {
                                 <li><strong>Arbitration:</strong> If negotiation and mediation fail</li>
                             </ul>
                             <p className="text-foreground/80 mt-4">
-                                Applicable law is the law of the jurisdiction where Beevora Labs is incorporated.
+                                Applicable law is the law of the Republic of Indonesia, where CV. Tensei Flow is registered.
                             </p>
                         </section>
 
@@ -183,9 +214,22 @@ export default function TermsOfService() {
                             <p className="text-foreground/80">
                                 For questions about these Terms:
                             </p>
-                            <p className="text-[#f59e0b] font-medium mt-2">
-                                Email: lowhanfish@gmail.com
-                            </p>
+                            <div className="mt-3 space-y-1 text-foreground/80">
+                                <p className="font-semibold text-foreground">CV. Tensei Flow (BeeVora Labs)</p>
+                                <p>BTN Graha Poasia Mas Blok A, Kel. Anduonohu, Kec. Poasia, Kota Kendari, Sulawesi Tenggara 93231</p>
+                                <p>
+                                    Phone:{" "}
+                                    <a href="tel:+6282114737897" className="text-[#f59e0b] font-medium hover:underline">+62 821-1473-7897</a>
+                                    {" | "}
+                                    <a href="tel:+6282291662895" className="text-foreground/70 hover:underline">+62 822-9166-2895 (Support)</a>
+                                </p>
+                                <p>
+                                    Email:{" "}
+                                    <a href="mailto:admin@beevoralabs.com" className="text-[#f59e0b] font-medium hover:underline">admin@beevoralabs.com</a>
+                                    {" | "}
+                                    <a href="mailto:lowhanfish@gmail.com" className="text-foreground/70 hover:underline">lowhanfish@gmail.com (Support)</a>
+                                </p>
+                            </div>
                         </section>
                     </div>
                 </div>

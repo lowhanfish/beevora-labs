@@ -16,6 +16,7 @@ import {
 const footerLinks = {
   Platform: [
     { name: "TotO-L Omni-Channel", href: "https://toto.beevoralabs.com" },
+    { name: "MBUTI", href: "https://mbuti.beevoralabs.com" },
     { name: "Orbit-Trace CRM", href: "#products" },
     { name: "Global Edge Network", href: "#features" },
     { name: "REST & GraphQL APIs", href: "#features" },
@@ -83,27 +84,71 @@ export default function Footer() {
               We connect AI with your knowledge, workflows, and business systems.
             </p>
 
-            {/* Direct Contact Info */}
-            <div className="space-y-3 font-sans text-sm">
+            {/* Legal Entity Disclosure */}
+            <p className="text-foreground/70 text-xs max-w-sm leading-relaxed border-l-2 border-amber-500/60 dark:border-yellow-400/60 pl-3">
+              BeeVora Labs and its products{" "}
               <a
-                href="mailto:lowhanfish@gmail.com"
-                className="flex items-center gap-3 text-foreground/70 hover:text-amber-500 dark:hover:text-yellow-300 transition-colors"
+                href="https://toto.beevoralabs.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-foreground font-medium underline underline-offset-2 hover:text-amber-500 dark:hover:text-yellow-300"
               >
-                <Mail className="w-4 h-4 text-amber-700 dark:text-yellow-400" />
-                <span>lowhanfish@gmail.com</span>
-              </a>
+                TotO
+              </a>{" "}
+              and{" "}
+              <a
+                href="https://mbuti.beevoralabs.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-foreground font-medium underline underline-offset-2 hover:text-amber-500 dark:hover:text-yellow-300"
+              >
+                MBUTI
+              </a>{" "}
+              are operated by <strong className="text-foreground">CV. Tensei Flow</strong>.
+            </p>
 
-              <div className="flex items-center gap-3 text-foreground/70">
-                <MapPin className="w-4 h-4 text-orange-700 dark:text-yellow-400" />
-                <span>Indonesia, Sulawesi Tenggara - Kendari</span>
+            {/* Direct Contact Info */}
+            <div className="space-y-2.5 font-sans text-sm">
+              <div className="flex items-start gap-3 text-foreground/75">
+                <MapPin className="w-4 h-4 text-orange-700 dark:text-yellow-400 shrink-0 mt-0.5" />
+                <div>
+                  <p className="font-semibold text-foreground">CV. Tensei Flow</p>
+                  <p className="leading-snug">
+                    BTN Graha Poasia Mas Blok A, Kel. Anduonohu, Kec. Poasia, Kota Kendari, Sulawesi Tenggara 93231
+                  </p>
+                </div>
               </div>
 
               <a
-                href="tel:+6282291662895"
-                className="flex items-center gap-3 text-foreground/70 hover:text-amber-500 dark:hover:text-yellow-300 transition-colors"
+                href="mailto:admin@beevoralabs.com"
+                className="flex items-center gap-3 text-foreground/75 hover:text-amber-500 dark:hover:text-yellow-300 transition-colors"
               >
-                <Phone className="w-4 h-4 text-amber-700 dark:text-yellow-400" />
-                <span>+62 822-9166-2895</span>
+                <Mail className="w-4 h-4 text-amber-700 dark:text-yellow-400 shrink-0" />
+                <span>admin@beevoralabs.com</span>
+              </a>
+
+              <a
+                href="mailto:lowhanfish@gmail.com"
+                className="flex items-center gap-3 text-foreground/60 hover:text-amber-500 dark:hover:text-yellow-300 transition-colors"
+              >
+                <Mail className="w-4 h-4 text-amber-700/70 dark:text-yellow-400/70 shrink-0" />
+                <span>lowhanfish@gmail.com (Support)</span>
+              </a>
+
+              <a
+                href="tel:+6282114737897"
+                className="flex items-center gap-3 text-foreground/75 hover:text-amber-500 dark:hover:text-yellow-300 transition-colors"
+              >
+                <Phone className="w-4 h-4 text-amber-700 dark:text-yellow-400 shrink-0" />
+                <span>+62 821-1473-7897</span>
+              </a>
+
+              <a
+                href="tel:+6282291662895"
+                className="flex items-center gap-3 text-foreground/60 hover:text-amber-500 dark:hover:text-yellow-300 transition-colors"
+              >
+                <Phone className="w-4 h-4 text-amber-700/70 dark:text-yellow-400/70 shrink-0" />
+                <span>+62 822-9166-2895 (Support)</span>
               </a>
             </div>
 
@@ -195,7 +240,7 @@ export default function Footer() {
             <span>All Systems Operational (99.9% Uptime)</span>
           </div>
 
-          <p>© {new Date().getFullYear()} Beevora Labs. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} CV. Tensei Flow (BeeVora Labs). All rights reserved.</p>
 
           <div className="flex items-center gap-4">
             <a href="/privacy-policy" className="hover:text-amber-500 dark:hover:text-yellow-300 transition-colors">Privacy</a>

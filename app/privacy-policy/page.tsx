@@ -17,7 +17,36 @@ export default function PrivacyPolicy() {
                             Beevora Labs Privacy Policy
                         </p>
                         <p className="text-sm text-foreground/60 mt-2">
-                            Last updated: May 2026
+                            Last updated: December 2026
+                        </p>
+                    </div>
+
+                    <div className="bg-card-bg border border-card-border rounded-2xl p-6 mb-8 text-sm text-foreground/80 space-y-2">
+                        <p>
+                            BeeVora Labs and its products{" "}
+                            <a href="https://toto.beevoralabs.com" target="_blank" rel="noopener noreferrer" className="text-[#f59e0b] underline underline-offset-2">
+                                TotO
+                            </a>{" "}
+                            and{" "}
+                            <a href="https://mbuti.beevoralabs.com" target="_blank" rel="noopener noreferrer" className="text-[#f59e0b] underline underline-offset-2">
+                                MBUTI
+                            </a>{" "}
+                            are operated by <strong className="text-foreground">CV. Tensei Flow</strong>.
+                        </p>
+                        <p>
+                            <strong className="text-foreground">Address:</strong> BTN Graha Poasia Mas Blok A, Kel. Anduonohu, Kec. Poasia, Kota Kendari, Sulawesi Tenggara 93231
+                        </p>
+                        <p>
+                            <strong className="text-foreground">Phone:</strong>{" "}
+                            <a href="tel:+6282114737897" className="text-[#f59e0b] hover:underline">+62 821-1473-7897</a>
+                            {" | "}
+                            <a href="tel:+6282291662895" className="text-foreground/70 hover:underline">+62 822-9166-2895 (Support)</a>
+                        </p>
+                        <p>
+                            <strong className="text-foreground">Email:</strong>{" "}
+                            <a href="mailto:admin@beevoralabs.com" className="text-[#f59e0b] hover:underline">admin@beevoralabs.com</a>
+                            {" | "}
+                            <a href="mailto:lowhanfish@gmail.com" className="text-foreground/70 hover:underline">lowhanfish@gmail.com (Support)</a>
                         </p>
                     </div>
 
@@ -27,7 +56,10 @@ export default function PrivacyPolicy() {
                                 1. Introduction
                             </h2>
                             <p className="text-foreground/80 mb-4">
-                                Beevora Labs ("we", "company") respects your privacy. This Privacy Policy explains how we collect, use, disclose, and protect your personal information when you use our services.
+                                BeeVora Labs, operated by <strong>CV. Tensei Flow</strong> (&quot;we&quot;, &quot;company&quot;), respects your privacy. This Privacy Policy explains how we collect, use, disclose, and protect your personal information when you use our services, including{" "}
+                                <a href="https://beevoralabs.com" className="text-[#f59e0b] hover:underline">BeeVora Labs</a>,{" "}
+                                <a href="https://toto.beevoralabs.com" target="_blank" rel="noopener noreferrer" className="text-[#f59e0b] hover:underline">TotO</a>, and{" "}
+                                <a href="https://mbuti.beevoralabs.com" target="_blank" rel="noopener noreferrer" className="text-[#f59e0b] hover:underline">MBUTI</a>.
                             </p>
                             <p className="text-foreground/80">
                                 By using Beevora Labs services, you consent to the collection and use of information in accordance with this policy.
@@ -131,9 +163,22 @@ export default function PrivacyPolicy() {
                             <p className="text-foreground/80">
                                 If you have questions about this Privacy Policy, please contact us at:
                             </p>
-                            <p className="text-[#f59e0b] font-medium mt-2">
-                                Email: lowhanfish@gmail.com
-                            </p>
+                            <div className="mt-3 space-y-1 text-foreground/80">
+                                <p className="font-semibold text-foreground">CV. Tensei Flow (BeeVora Labs)</p>
+                                <p>BTN Graha Poasia Mas Blok A, Kel. Anduonohu, Kec. Poasia, Kota Kendari, Sulawesi Tenggara 93231</p>
+                                <p>
+                                    Phone:{" "}
+                                    <a href="tel:+6282114737897" className="text-[#f59e0b] font-medium hover:underline">+62 821-1473-7897</a>
+                                    {" | "}
+                                    <a href="tel:+6282291662895" className="text-foreground/70 hover:underline">+62 822-9166-2895 (Support)</a>
+                                </p>
+                                <p>
+                                    Email:{" "}
+                                    <a href="mailto:admin@beevoralabs.com" className="text-[#f59e0b] font-medium hover:underline">admin@beevoralabs.com</a>
+                                    {" | "}
+                                    <a href="mailto:lowhanfish@gmail.com" className="text-foreground/70 hover:underline">lowhanfish@gmail.com (Support)</a>
+                                </p>
+                            </div>
                         </section>
                     </div>
                 </div>

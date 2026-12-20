@@ -24,10 +24,38 @@ export default function DataDeletion() {
                     </div>
 
                     {/* Intro */}
-                    <div className="bg-card-bg border border-card-border rounded-2xl p-6 mb-8">
-                        <p className="text-foreground/80">
-                            Beevora Labs respects your privacy rights. You can request deletion of your personal data at any time. This page explains how to submit a request and what to expect.
+                    <div className="bg-card-bg border border-card-border rounded-2xl p-6 mb-8 space-y-3 text-foreground/80">
+                        <p>
+                            BeeVora Labs and its products{" "}
+                            <a href="https://toto.beevoralabs.com" target="_blank" rel="noopener noreferrer" className="text-[#f59e0b] underline underline-offset-2">
+                                TotO
+                            </a>{" "}
+                            and{" "}
+                            <a href="https://mbuti.beevoralabs.com" target="_blank" rel="noopener noreferrer" className="text-[#f59e0b] underline underline-offset-2">
+                                MBUTI
+                            </a>{" "}
+                            are operated by <strong className="text-foreground">CV. Tensei Flow</strong>. We respect your privacy rights and you can request deletion of your personal data at any time. This page explains how to submit a request and what to expect.
                         </p>
+                        <div className="text-sm space-y-1 pt-2 border-t border-card-border">
+                            <p>
+                                <strong className="text-foreground">Operator:</strong> CV. Tensei Flow
+                            </p>
+                            <p>
+                                <strong className="text-foreground">Address:</strong> BTN Graha Poasia Mas Blok A, Kel. Anduonohu, Kec. Poasia, Kota Kendari, Sulawesi Tenggara 93231
+                            </p>
+                            <p>
+                                <strong className="text-foreground">Phone:</strong>{" "}
+                                <a href="tel:+6282114737897" className="text-[#f59e0b] hover:underline">+62 821-1473-7897</a>
+                                {" | "}
+                                <a href="tel:+6282291662895" className="text-foreground/70 hover:underline">+62 822-9166-2895 (Support)</a>
+                            </p>
+                            <p>
+                                <strong className="text-foreground">Email:</strong>{" "}
+                                <a href="mailto:admin@beevoralabs.com" className="text-[#f59e0b] hover:underline">admin@beevoralabs.com</a>
+                                {" | "}
+                                <a href="mailto:lowhanfish@gmail.com" className="text-foreground/70 hover:underline">lowhanfish@gmail.com (Support)</a>
+                            </p>
+                        </div>
                     </div>
 
                     {/* Content */}
@@ -54,7 +82,10 @@ export default function DataDeletion() {
                                                 Send an email request to:
                                             </p>
                                             <p className="text-[#f59e0b] font-medium">
-                                                lowhanfish@gmail.com
+                                                <a href="mailto:admin@beevoralabs.com" className="hover:underline">admin@beevoralabs.com</a>
+                                            </p>
+                                            <p className="text-foreground/70 text-sm">
+                                                or <a href="mailto:lowhanfish@gmail.com" className="hover:underline">lowhanfish@gmail.com</a> (Support)
                                             </p>
                                             <p className="text-foreground/60 text-sm mt-2">
                                                 Subject: "Data Deletion Request"
@@ -234,9 +265,22 @@ export default function DataDeletion() {
                             <p className="text-foreground/80 mb-4">
                                 If you have questions about this process:
                             </p>
-                            <p className="text-[#f59e0b] font-medium">
-                                Email: lowhanfish@gmail.com
-                            </p>
+                            <div className="space-y-1 text-foreground/80">
+                                <p className="font-semibold text-foreground">CV. Tensei Flow (BeeVora Labs)</p>
+                                <p>BTN Graha Poasia Mas Blok A, Kel. Anduonohu, Kec. Poasia, Kota Kendari, Sulawesi Tenggara 93231</p>
+                                <p>
+                                    Phone:{" "}
+                                    <a href="tel:+6282114737897" className="text-[#f59e0b] font-medium hover:underline">+62 821-1473-7897</a>
+                                    {" | "}
+                                    <a href="tel:+6282291662895" className="text-foreground/70 hover:underline">+62 822-9166-2895 (Support)</a>
+                                </p>
+                                <p>
+                                    Email:{" "}
+                                    <a href="mailto:admin@beevoralabs.com" className="text-[#f59e0b] font-medium hover:underline">admin@beevoralabs.com</a>
+                                    {" | "}
+                                    <a href="mailto:lowhanfish@gmail.com" className="text-foreground/70 hover:underline">lowhanfish@gmail.com (Support)</a>
+                                </p>
+                            </div>
                             <p className="text-foreground/60 text-sm mt-2">
                                 Our support team is ready to assist you.
                             </p>
