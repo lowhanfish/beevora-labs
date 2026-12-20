@@ -60,12 +60,12 @@ export default function Footer() {
       <div className="site-container py-12 lg:py-16">
 
         {/* Main Grid */}
-        <div className="grid gap-12 lg:grid-cols-12 mb-16">
+        <div className="grid gap-10 lg:grid-cols-12 mb-10">
 
-          {/* Brand & Contact (Span 5) */}
-          <div className="lg:col-span-5 space-y-6">
+          {/* Brand & Socials (Span 4) */}
+          <div className="lg:col-span-4 space-y-5">
             <a href="#home" className="inline-flex items-center gap-2.5 group">
-              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-400 via-amber-500 to-orange-500 dark:from-yellow-300 dark:via-yellow-400 dark:to-amber-500 p-[1.5px] shadow-sm dark:shadow-[0_0_15px_rgba(245,158,11,0.3)] dark:shadow-[0_0_20px_rgba(250,204,21,0.4)]">
+              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-400 via-amber-500 to-orange-500 dark:from-yellow-300 dark:via-yellow-400 dark:to-amber-500 p-[1.5px] shadow-sm dark:shadow-[0_0_20px_rgba(250,204,21,0.4)]">
                 <div className="w-full h-full bg-[#090704] dark:bg-[#080703] rounded-[10px] flex items-center justify-center">
                   <img
                     src="/logo.png"
@@ -79,81 +79,13 @@ export default function Footer() {
               </span>
             </a>
 
-            <p className="text-foreground/75 text-sm max-w-sm leading-relaxed">
+            <p className="text-foreground/75 text-sm max-w-xs leading-relaxed">
               SaaS platforms, applied AI research, and custom software development.
               We connect AI with your knowledge, workflows, and business systems.
             </p>
 
-            {/* Legal Entity Disclosure */}
-            <p className="text-foreground/70 text-xs max-w-sm leading-relaxed border-l-2 border-amber-500/60 dark:border-yellow-400/60 pl-3">
-              BeeVora Labs and its products{" "}
-              <a
-                href="https://toto.beevoralabs.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-foreground font-medium underline underline-offset-2 hover:text-amber-500 dark:hover:text-yellow-300"
-              >
-                TotO
-              </a>{" "}
-              and{" "}
-              <a
-                href="https://mbuti.beevoralabs.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-foreground font-medium underline underline-offset-2 hover:text-amber-500 dark:hover:text-yellow-300"
-              >
-                MBUTI
-              </a>{" "}
-              are operated by <strong className="text-foreground">CV. Tensei Flow</strong>.
-            </p>
-
-            {/* Direct Contact Info */}
-            <div className="space-y-2.5 font-sans text-sm">
-              <div className="flex items-start gap-3 text-foreground/75">
-                <MapPin className="w-4 h-4 text-orange-700 dark:text-yellow-400 shrink-0 mt-0.5" />
-                <div>
-                  <p className="font-semibold text-foreground">CV. Tensei Flow</p>
-                  <p className="leading-snug">
-                    BTN Graha Poasia Mas Blok A, Kel. Anduonohu, Kec. Poasia, Kota Kendari, Sulawesi Tenggara 93231
-                  </p>
-                </div>
-              </div>
-
-              <a
-                href="mailto:admin@beevoralabs.com"
-                className="flex items-center gap-3 text-foreground/75 hover:text-amber-500 dark:hover:text-yellow-300 transition-colors"
-              >
-                <Mail className="w-4 h-4 text-amber-700 dark:text-yellow-400 shrink-0" />
-                <span>admin@beevoralabs.com</span>
-              </a>
-
-              <a
-                href="mailto:lowhanfish@gmail.com"
-                className="flex items-center gap-3 text-foreground/60 hover:text-amber-500 dark:hover:text-yellow-300 transition-colors"
-              >
-                <Mail className="w-4 h-4 text-amber-700/70 dark:text-yellow-400/70 shrink-0" />
-                <span>lowhanfish@gmail.com (Support)</span>
-              </a>
-
-              <a
-                href="tel:+6282114737897"
-                className="flex items-center gap-3 text-foreground/75 hover:text-amber-500 dark:hover:text-yellow-300 transition-colors"
-              >
-                <Phone className="w-4 h-4 text-amber-700 dark:text-yellow-400 shrink-0" />
-                <span>+62 821-1473-7897</span>
-              </a>
-
-              <a
-                href="tel:+6282291662895"
-                className="flex items-center gap-3 text-foreground/60 hover:text-amber-500 dark:hover:text-yellow-300 transition-colors"
-              >
-                <Phone className="w-4 h-4 text-amber-700/70 dark:text-yellow-400/70 shrink-0" />
-                <span>+62 822-9166-2895 (Support)</span>
-              </a>
-            </div>
-
             {/* Socials */}
-            <div className="flex gap-2.5 pt-2">
+            <div className="flex gap-2.5 pt-1">
               {socialLinks.map((social) => (
                 <a
                   key={social.name}
@@ -169,11 +101,11 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Links Columns (Span 7) */}
-          <div className="lg:col-span-7 grid grid-cols-2 sm:grid-cols-4 gap-8">
+          {/* Links Columns (Span 8) */}
+          <div className="lg:col-span-8 grid grid-cols-2 sm:grid-cols-4 gap-8">
             {Object.entries(footerLinks).map(([category, links]) => (
               <div key={category} className="space-y-4">
-                <h4 className="text-sm font-sans font-bold uppercase tracking-wider text-foreground">
+                <h4 className="text-xs font-sans font-bold uppercase tracking-wider text-foreground">
                   {category}
                 </h4>
                 <ul className="space-y-2.5">
@@ -194,8 +126,100 @@ export default function Footer() {
 
         </div>
 
+        {/* Legal Entity & Contact Strip */}
+        <div className="rounded-2xl border border-card-border bg-card-bg/60 p-5 sm:p-6 mb-6 grid gap-6 lg:grid-cols-12 items-start">
+          {/* Operator & Address */}
+          <div className="lg:col-span-5 space-y-2">
+            <div className="flex items-center gap-2">
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-500/30 dark:border-yellow-400/30 bg-amber-500/10 dark:bg-yellow-400/10 px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wide text-amber-700 dark:text-yellow-300">
+                CV. Tensei Flow
+              </span>
+              <span className="text-xs text-foreground/55">Registered Operator</span>
+            </div>
+            <p className="text-xs text-foreground/70 leading-relaxed">
+              BeeVora Labs and its products{" "}
+              <a
+                href="https://toto.beevoralabs.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-foreground font-medium underline decoration-amber-500/50 underline-offset-2 hover:text-amber-500 dark:hover:text-yellow-300"
+              >
+                TotO
+              </a>{" "}
+              and{" "}
+              <a
+                href="https://mbuti.beevoralabs.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-foreground font-medium underline decoration-amber-500/50 underline-offset-2 hover:text-amber-500 dark:hover:text-yellow-300"
+              >
+                MBUTI
+              </a>{" "}
+              are operated by <strong className="text-foreground">CV. Tensei Flow</strong>.
+            </p>
+            <div className="flex items-start gap-2 text-xs text-foreground/65 pt-0.5">
+              <MapPin className="w-3.5 h-3.5 text-amber-700 dark:text-yellow-400 shrink-0 mt-0.5" />
+              <span className="leading-relaxed">
+                BTN Graha Poasia Mas Blok A, Kel. Anduonohu, Kec. Poasia, Kota Kendari, Sulawesi Tenggara 93231
+              </span>
+            </div>
+          </div>
+
+          {/* Email */}
+          <div className="lg:col-span-4 lg:border-l lg:border-card-border lg:pl-6 space-y-2.5">
+            <p className="text-[11px] font-bold uppercase tracking-wider text-foreground/50">
+              Email
+            </p>
+            <div className="space-y-2 text-sm">
+              <a
+                href="mailto:admin@beevoralabs.com"
+                className="flex items-center gap-2.5 text-foreground/90 hover:text-amber-500 dark:hover:text-yellow-300 transition-colors"
+              >
+                <Mail className="w-4 h-4 text-amber-700 dark:text-yellow-400 shrink-0" />
+                <span className="font-medium">admin@beevoralabs.com</span>
+              </a>
+              <a
+                href="mailto:lowhanfish@gmail.com"
+                className="flex items-center gap-2.5 text-foreground/60 hover:text-amber-500 dark:hover:text-yellow-300 transition-colors text-xs"
+              >
+                <Mail className="w-3.5 h-3.5 text-foreground/45 shrink-0" />
+                <span>lowhanfish@gmail.com</span>
+                <span className="rounded bg-foreground/5 border border-card-border px-1.5 py-0.5 text-[10px] uppercase tracking-wide text-foreground/55">
+                  Support
+                </span>
+              </a>
+            </div>
+          </div>
+
+          {/* Phone */}
+          <div className="lg:col-span-3 lg:border-l lg:border-card-border lg:pl-6 space-y-2.5">
+            <p className="text-[11px] font-bold uppercase tracking-wider text-foreground/50">
+              Phone
+            </p>
+            <div className="space-y-2 text-sm">
+              <a
+                href="tel:+6282114737897"
+                className="flex items-center gap-2.5 text-foreground/90 hover:text-amber-500 dark:hover:text-yellow-300 transition-colors"
+              >
+                <Phone className="w-4 h-4 text-amber-700 dark:text-yellow-400 shrink-0" />
+                <span className="font-medium whitespace-nowrap">+62 821-1473-7897</span>
+              </a>
+              <a
+                href="tel:+6282291662895"
+                className="flex items-center gap-2.5 text-foreground/60 hover:text-amber-500 dark:hover:text-yellow-300 transition-colors text-xs"
+              >
+                <Phone className="w-3.5 h-3.5 text-foreground/45 shrink-0" />
+                <span className="whitespace-nowrap">+62 822-9166-2895</span>
+                <span className="rounded bg-foreground/5 border border-card-border px-1.5 py-0.5 text-[10px] uppercase tracking-wide text-foreground/55">
+                  Support
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+
         {/* Newsletter Box */}
-        <div className="p-6 sm:p-8 rounded-3xl bg-card-bg border border-card-border mb-12 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div className="p-5 sm:p-6 rounded-2xl bg-card-bg border border-card-border mb-10 flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="space-y-1 text-center md:text-left">
             <h4 className="text-base font-bold text-foreground flex items-center justify-center md:justify-start gap-2">
               <Sparkles className="w-4 h-4 text-amber-700 dark:text-yellow-400" />
